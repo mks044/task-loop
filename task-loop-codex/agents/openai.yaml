@@ -1,0 +1,7 @@
+interface:
+  display_name: "Task Loop Codex"
+  short_description: "Run substantive work through a self-extending Codex task loop"
+  default_prompt: "Use $task-loop-codex for this task."
+
+policy:
+  allow_implicit_invocation: true
